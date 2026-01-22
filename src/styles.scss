@@ -1,0 +1,70 @@
+.Guziki
+{
+    display: inline-block;
+    background-color: rgb(70, 70, 70);
+    padding: 5px;
+    border: 5px solid rgb(12, 12, 75);
+    max-width: fit-content;
+    text-align: center;
+}
+.Filtry
+{
+    background-color: rgb(70, 70, 70);
+    font-size: 16px;
+    text-align: center;
+    border: 5px solid rgb(45, 45, 170);
+    max-width: fit-content;
+    justify-self: center;
+    padding: 5px;
+}
+.Data
+{
+    display: grid;
+    grid-template-columns: auto auto;
+    padding: 5px;
+    float: left;
+    justify-content: center;
+    max-width: 35%;
+    text-align: center;
+}
+.Data div{
+    font-size: 16px;
+    text-align: center;
+}
+.Data img {
+    max-width: 200px;
+    height: auto;
+    text-align: center;
+}
+.Data p
+{
+    border: 5px solid darkred;
+    max-width: fit-content;
+    float: left;
+    background-color: rgb(70, 70, 70);
+}
+body
+{
+    background-color: rgb(121, 121, 121);
+    max-width: 100%;
+    text-align: center;
+}
+button
+{
+	background-color:#7892c2;
+	border-radius:42px;
+	cursor:pointer;
+	color:#ffffff;
+	font-family:Arial;
+	font-size:18px;
+	padding:6px 10px;
+	text-decoration:none;
+}
+button:hover
+{
+	background-color:#476e9e;
+}
+h1
+{
+    font-size: 50px;
+}
